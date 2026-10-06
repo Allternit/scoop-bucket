@@ -1,6 +1,6 @@
-# Gizziio Scoop bucket
+# Allternit Scoop bucket
 
 ```powershell
-scoop bucket add gizziio https://github.com/Gizziio/scoop-bucket
+scoop bucket add allternit https://github.com/Allternit/scoop-bucket
 scoop install gizzi-code
 ```
